@@ -6,6 +6,7 @@ Welcome to the coffee_mod wiki!
 * http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_Serial.html
 * http://elinux.org/RPi_Serial_Connection
 
+
 * c't project
 * https://www.heise.de/ct/artikel/Sharespresso-NFC-Bezahlsystem-fuer-Kaffeevollautomaten-3058350.html
 * https://github.com/psct/sharespresso
@@ -13,3 +14,4 @@ Welcome to the coffee_mod wiki!
 * https://www.heise.de/ct/ausgabe/2016-2-NFC-Bezahlsystem-fuer-Kaffeevollautomaten-3057531.html?wt_mc=print.ct.2016.02.110#zsdb-article-links
 
 
+* http://www.computime.de/produkte-loesungen/136666/ausweise.html
